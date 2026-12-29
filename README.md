@@ -6,8 +6,8 @@ I enjoy working on things where **latency, state, and correctness matter.**
 
 ### Projects
 
-🔹 **[Maven AI](https://sparsh-jhunjhunwala.vercel.app/projects/maven-ai)** (invite-only beta, source code private)
-Real-time voice mock interviews with adaptive conversations, live coding, and AI-scored feedback.
+🔹 **[Maven AI](https://sparsh-jhunjhunwala.vercel.app/projects/maven-ai)** (open beta, source code private)
+Real-time voice mock interviews with adaptive conversations, spoken follow-ups, and AI-scored feedback.
 
 `TypeScript` · `Python` · `LiveKit` · `Postgres`
 
